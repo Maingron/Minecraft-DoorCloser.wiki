@@ -1,0 +1,1 @@
+Links: [GitHub](https://github.com/Maingron/Minecraft-DoorCloser) | [Wiki (GitHub)](https://github.com/Maingron/Minecraft-DoorCloser/wiki) | [Modrinth](https://modrinth.com/plugin/doorcloser2) | [SpigotMC](https://www.spigotmc.org/resources/doorcloser.130704)
